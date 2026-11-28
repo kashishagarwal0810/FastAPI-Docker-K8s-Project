@@ -91,7 +91,7 @@ kubectl apply -f diabetes-prediction-model-deployment.yaml
 
 🙌 Credits
 
-Created by `ABHISHEK VEERAMALLA`
+Created by `Kashish Agarwal`
 
-Subscribe for more DevOps + MLOps content on the YouTube Channel - `Abhishek.Veeramalla`
+For more Info, contact me: `kashish.ag0810@gmail.com`
 
